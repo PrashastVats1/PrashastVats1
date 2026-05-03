@@ -7,7 +7,7 @@
   <p>
     <a href="https://prashastvats1.github.io/">Portfolio</a> ·
     <a href="https://www.linkedin.com/in/prashast-vats-a3a395199/">LinkedIn</a> ·
-    <a href="https://prashastvats1.github.io/#/blog">Blog</a>
+    <a href="https://prashastvats1.github.io/#/blog">Blog</a> ·
     <a href="https://dev.to/prashast_vats">Dev.to</a>
   </p>
 </div>
@@ -16,7 +16,6 @@
 
 ### 🔨 What I'm building right now
 
-- **[Movie App](https://movie-app-react-native-project.vercel.app/)** — React Native + TMDB + Appwrite. Debounced search, save/unsave, trending algorithm.
 - **Mood-based Profile Image Generator** — Generate avatar/profile images driven by mood input using AI.
 - **Game Scheduler** — A scheduling and coordination tool for gamers to organize sessions across titles.
 
@@ -26,6 +25,8 @@
 
 **Resume Analyzer** — Upload a PDF (resume or any document), ask questions, get AI-powered answers grounded in the document. Built to learn CI/CD — includes a full Jenkins pipeline, Docker setup, and pytest suite.  
 `Python` `FastAPI` `OpenAI` `PyMuPDF` `Docker` · [Live demo](https://resume-analyzer-laqi.onrender.com)
+
+**[Movie App](https://movie-app-react-native-project.vercel.app/)** — React Native + TMDB + Appwrite. Debounced search, save/unsave, trending algorithm.
 
 **ResNet + FAISS Vision Model** — A computer vision pipeline for a client that cut their manual review costs by ~$300/month.  
 The model performed well enough that the client commissioned a dedicated $15K server rack for production vision AI.  
