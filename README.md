@@ -54,7 +54,7 @@ Placed 2nd out of 8 teams in an internal hackathon.
 
 **AI / ML**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-`ResNet` · `FAISS` · `LangChain` · `Azure OpenAI`
+`ResNet` · `FAISS` · `Azure OpenAI`
 
 **Tools & Infra**  
 ![Appwrite](https://img.shields.io/badge/Appwrite-F02E65?style=flat&logo=appwrite&logoColor=white)
